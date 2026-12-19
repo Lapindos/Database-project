@@ -1,7 +1,9 @@
 # Домашнее задание
 
-Практическая работа «Первые шаги в PostgreSQL через pgAdmin».
+В pgAdmin создал базу practice1. В ней таблицы students и teachers. Поле id это первичный ключ, номер подставляется сам.
 
-Условие: [Практическая работа. Первые шаги в PostgreSQL.pdf](<../class/Практическая работа. Первые шаги в PostgreSQL.pdf>).
+В students сначала были три строки. Иванову поменял возраст с 19 на 22. Сидорова удалил. Остались две записи: Иванов и Петрова.
 
-Отчёт: [Первые шаги в PostgreSQL.pdf](<Первые шаги в PostgreSQL.pdf>). База `practice1`, таблица `students`, задания 1–7.
+![Таблицы students и teachers](screenshots/tables.png)
+
+Отчёт: [Первые шаги в PostgreSQL.pdf](<Первые шаги в PostgreSQL.pdf>).
